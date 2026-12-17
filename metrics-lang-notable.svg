@@ -21,14 +21,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="211.8215654835462" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="211.8215654835462" y="0" width="100.2036760347796" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="312.02524151832586" y="0" width="47.54445672440512" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="359.56969824273096" y="0" width="33.537844065900636" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="393.1075423086316" y="0" width="25.57800751130263" height="8" fill="#3D6117"/>
-                    <rect mask="url(#languages-bar)" x="418.68554981993424" y="0" width="22.751297408455002" height="8" fill="#3d6ac9"/>
-                    <rect mask="url(#languages-bar)" x="441.43684722838924" y="0" width="9.391975521567794" height="8" fill="#3A4E3A"/>
-                    <rect mask="url(#languages-bar)" x="450.828822749957" y="0" width="9.171177250042994" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="211.8197101409091" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="211.8197101409091" y="0" width="100.19702782166652" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="312.0167379625756" y="0" width="47.559623529204785" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="359.5763614917804" y="0" width="33.53561893062091" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="393.1119804224013" y="0" width="25.576310487284427" height="8" fill="#3D6117"/>
+                    <rect mask="url(#languages-bar)" x="418.68829090968575" y="0" width="22.749787928166892" height="8" fill="#3d6ac9"/>
+                    <rect mask="url(#languages-bar)" x="441.43807883785263" y="0" width="9.39135239218481" height="8" fill="#3A4E3A"/>
+                    <rect mask="url(#languages-bar)" x="450.8294312300374" y="0" width="9.170568769962534" height="8" fill="#ededed"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -138,8 +138,8 @@
                         <span class="name">@eunomia-bpf/ebpfos</span>
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="16" height="16" class="gauge">
                             <circle class="gauge-base" r="12.5" cx="15" cy="15"/>
-                            <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" stroke-dasharray="313.24749880895666 329"/>
-                            <text x="15" y="15" dominant-baseline="central">27979</text>
+                            <circle class="gauge-arc" transform="rotate(-90 15 15)" r="12.5" cx="15" cy="15" stroke-dasharray="313.255 329"/>
+                            <text x="15" y="15" dominant-baseline="central">27993</text>
                         </svg>
                         <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
